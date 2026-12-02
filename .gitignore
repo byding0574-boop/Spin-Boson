@@ -1,1 +1,7 @@
-*/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+Results/
+More Simulation Attempts/
